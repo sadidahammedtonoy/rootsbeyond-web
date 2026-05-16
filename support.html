@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Roots Beyond</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/appicon.jpeg" alt="Roots Beyond Logo" class="logo-icon"> Roots Beyond
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="support.html" class="active">Support</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section style="padding-top: 150px;">
+        <div class="container">
+            <h2 style="text-align: left;">Support Center</h2>
+            <div class="support-container">
+                <!-- Support Form -->
+                <div class="feature-card" style="padding: 2rem; background: var(--card-bg);">
+                    <form id="supportForm">
+                        <div class="form-group">
+                            <label for="name">User Name</label>
+                            <input type="text" id="name" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="name@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Problem Subject</label>
+                            <input type="text" id="subject" placeholder="What can we help you with?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Describe your issue in detail..." required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Attachment (Optional)</label>
+                            <div class="upload-area" id="dropArea">
+                                <i class="fas fa-cloud-upload-alt" style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                                <p>Drag & drop images here or <strong>browse</strong></p>
+                                <input type="file" id="fileInput" hidden accept="image/*">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+                    </form>
+                    
+                    <!-- Success Message UI (Hidden by default) -->
+                    <div id="successMessage" style="display: none; text-align: center; padding: 4rem 2rem; animation: fadeInUp 0.5s ease;">
+                        <div style="width: 80px; height: 80px; background: #0C6C20; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem; box-shadow: 0 10px 20px rgba(12, 108, 32, 0.3);">
+                            <i class="fas fa-check" style="font-size: 2.5rem; color: white;"></i>
+                        </div>
+                        <h2 style="color: white; margin-bottom: 1rem; font-size: 2rem;">Success!</h2>
+                        <p style="color: var(--text-muted); margin-bottom: 2.5rem; max-width: 320px; margin-left: auto; margin-right: auto; line-height: 1.6;">Your support request has been submitted successfully. Our team will review it and get back to you within 24 hours.</p>
+                        <button class="btn btn-primary" onclick="location.reload()" style="width: 100%; padding: 1rem;">Done</button>
+                    </div>
+                </div>
+
+                <!-- Support Information -->
+                <div>
+                    <div class="why-card" style="margin-bottom: 2rem;">
+                        <h3>Contact Information</h3>
+                        <ul style="margin-top: 1rem;">
+                            <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 15px;">
+                                <i class="fas fa-envelope" style="color: var(--primary-color);"></i>
+                                <span>sales@arborapackaging.com</span>
+                            </li>
+                            <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 15px;">
+                                <i class="fas fa-clock" style="color: var(--primary-color);"></i>
+                                <span>Mon - Fri: 9:00 AM - 6:00 PM</span>
+                            </li>
+                            <li style="display: flex; align-items: center; gap: 15px;">
+                                <i class="fas fa-headset" style="color: var(--primary-color);"></i>
+                                <span>24/7 Ticketing System</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="why-card">
+                        <h3>Frequently Asked Questions</h3>
+                        <div style="margin-top: 1.5rem;">
+                            <div style="margin-bottom: 1.5rem;">
+                                <h4 style="color: white; font-size: 1.1rem;">How do I reset my password?</h4>
+                                <p style="font-size: 0.9rem;">You can reset your password from the login screen by tapping 'Forgot Password'.</p>
+                            </div>
+                            <div style="margin-bottom: 1.5rem;">
+                                <h4 style="color: white; font-size: 1.1rem;">What if a delivery fails?</h4>
+                                <p style="font-size: 0.9rem;">Mark the status as 'Failed' and provide a reason in the report section.</p>
+                            </div>
+                            <div>
+                                <h4 style="color: white; font-size: 1.1rem;">Is my data secure?</h4>
+                                <p style="font-size: 0.9rem;">Yes, we use industry-standard encryption to protect all your delivery and user data.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as index) -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                        <img src="assets/appicon.jpeg" alt="Roots Beyond Logo" class="logo-icon"> Roots Beyond
+                    </a>
+                    <p>Transforming delivery operations through smart technology and intuitive design.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="support.html">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> sales@arborapackaging.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Roots Beyond. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Form Handling
+        const supportForm = document.getElementById('supportForm');
+        const successMessage = document.getElementById('successMessage');
+        const dropArea = document.getElementById('dropArea');
+        const fileInput = document.getElementById('fileInput');
+
+        if (supportForm) {
+            supportForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                supportForm.style.display = 'none';
+                successMessage.style.display = 'block';
+            });
+        }
+
+        if (dropArea) {
+            dropArea.addEventListener('click', () => fileInput.click());
+            dropArea.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                dropArea.style.borderColor = 'var(--primary-color)';
+            });
+            dropArea.addEventListener('dragleave', () => {
+                dropArea.style.borderColor = 'rgba(255,255,255,0.2)';
+            });
+            dropArea.addEventListener('drop', (e) => {
+                e.preventDefault();
+                dropArea.style.borderColor = 'var(--primary-color)';
+                const files = e.dataTransfer.files;
+                if (files.length > 0) {
+                    dropArea.querySelector('p').innerHTML = `<strong>${files[0].name}</strong> uploaded`;
+                }
+            });
+        }
+
+        if (fileInput) {
+            fileInput.addEventListener('change', () => {
+                if (fileInput.files.length > 0) {
+                    dropArea.querySelector('p').innerHTML = `<strong>${fileInput.files[0].name}</strong> uploaded`;
+                }
+            });
+        }
+    </script>
+</body>
+</html>
